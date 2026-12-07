@@ -1,0 +1,12 @@
+[
+  {
+    "listing": "/index.html",
+    "items": []
+  },
+  {
+    "listing": "/blog.html",
+    "items": [
+      "/posts/2026-10-24-what-is-advice-complexity.html"
+    ]
+  }
+]

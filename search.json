@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Pratik Chowdhury",
+    "section": "",
+    "text": "Pratik Chowdhury\n    pc.22cs1104@phd.nitdgp.ac.in\n    \n      Hi, I am Pratik Chowdhury, a PhD scholar in Computer Science and Engineering at the National Institute of Technology Durgapur. Before this, I completed my M.Tech at GCECT and my B.Tech at GCELT, both in Information Technology.\n      I am broadly interested in theoretical computer science. My research is on decision making under uncertainty, loosely speaking, how to make good decisions when the future is unknown. I am also interested in the theory of large language models, especially what information theory can tell us about how they handle uncertainty.\n    \n  \n  \n    \n    \n      PhD Scholar\n      NIT Durgapur CSE\n    \n  \n\n\nNo matching items\n\n\n\n\n\n  Recent news\n  \n    Dec 2026Our paper \"Online AdWords under Few-Bit Pacing Caps\", with Naren Debnath and Sajal Mukhopadhyay, has been accepted at EIDWT 2027.\n    May 2025Attended the Workshop on Theoretical, Algorithmic, and Spectral Approaches in Graph Theory at IIT (ISM) Dhanbad (online).\n    Jul 2024Attended the ACM Summer School on Algorithmic Approaches to NP-completeness at PSG Tech.\n  \n\n\n\nNo matching items\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "posts/2026-10-24-what-is-advice-complexity.html",
+    "href": "posts/2026-10-24-what-is-advice-complexity.html",
+    "title": "What is advice complexity?",
+    "section": "",
+    "text": "An online algorithm receives its input one request at a time and must make an irrevocable decision for each request without seeing the future. Its quality is usually measured by the competitive ratio.\n\nDefinition 1 (Competitive ratio) An online algorithm \\(\\ALG\\) for a maximisation problem is \\(c\\)-competitive if there is a constant \\(\\alpha\\) such that, for every input \\(\\sigma\\), \\[\n\\ALG(\\sigma) \\;\\ge\\; \\frac{1}{c}\\,\\OPT(\\sigma) - \\alpha .\n\\]\n\nAdvice complexity asks a quantitative question: how much information about the future is needed to do better? An oracle that knows the whole input writes bits on an advice tape, and the algorithm may read them while processing the requests. The advice complexity of reaching a ratio \\(c\\) is the smallest number of bits \\(b(n)\\), as a function of the input length \\(n\\), that suffices.\nThis gives a fine-grained picture between two extremes: with zero advice we are in the classical online setting, and with enough advice the algorithm can be optimal. The interesting part is everything in between.\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Pratik Chowdhury",
+    "section": "",
+    "text": "Blog\n\nNotes on online algorithms, advice, and randomness.\n\n\n\n  \n    \n      What is advice complexity?\n      A short introduction to the model behind most of my work.\n      Oct 24, 2026 · 1 min\n    \n  \n\n\n\nNo matching items\n\n\n\n\n\n\n\n\n Back to top"
+  }
+]
